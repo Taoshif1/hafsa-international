@@ -65,9 +65,24 @@ hafsa-travels-frontend/
 └── PROMPTS.md
 ```
 
-## 6. Domain and hosting
+## 6. Deployment
 
-A domain and website hosting are separate. Since this is a static frontend, it can be deployed to a static hosting platform such as Vercel, Netlify, or HostSeba if the selected package supports static websites. Connect the custom domain after the deployment works. Do not change nameservers or DNS records until the hosting provider gives you the exact records to add.
+**Recommended: Vercel**
+
+This is a Vite single-page React app. Import `Taoshif1/hafsa-international` into Vercel and use:
+
+- Root Directory: `client`
+- Framework Preset: `Vite`
+- Install Command: `npm install`
+- Build Command: `npm run build`
+- Output Directory: `dist`
+- Production Branch: `main`
+
+The `client/vercel.json` file includes the SPA rewrite required for direct visits to `/login` and `/account`.
+
+**Netlify alternative:** set the Base directory to `client`, Build command to `npm run build`, and Publish directory to `dist`. The `client/public/_redirects` file provides the SPA fallback.
+
+After the first deployment succeeds, add the HostSeba domain in the hosting dashboard and follow the exact DNS records it provides. Do not change nameservers or DNS records in advance.
 
 ## 7. Before launch
 
