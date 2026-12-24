@@ -16,43 +16,49 @@ const slides = [
       "Visa processing, manpower, Umrah, tourism and air ticketing information from Hafsa International Travels Link.",
     image:
       "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2200&q=88",
+    position: "center 48%",
     alt: "Passenger aircraft ready for an international journey",
     action: "Explore Our Services",
-    message: "Hello, I would like more information about your travel and recruitment services.",
+    message:
+      "Hello, I would like more information about your travel and recruitment services.",
   },
   {
-    eyebrow: "TOP DESTINATIONS",
+    eyebrow: "OVERSEAS MANPOWER",
     title: (
       <>
-        Tour, travel and
+        Building careers.
         <br />
-        <em>work opportunities.</em>
+        <em>Creating opportunities.</em>
       </>
     ),
     description:
-      "Explore Asia, the Middle East, Europe, Umrah and Hajj, Australia and the USA.",
+      "Enquire about overseas manpower services and get information about the recruitment process and required documentation.",
     image:
-      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=2200&q=88",
-    alt: "Scenic international travel destination",
-    action: "Explore Destinations",
-    message: "Hello, I would like information about your destinations and travel services.",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Dubai_constr_workers.jpg/1920px-Dubai_constr_workers.jpg",
+    position: "center 48%",
+    alt: "Construction workers in Dubai",
+    action: "Manpower Enquiry",
+    message:
+      "Hello, I would like to know more about your overseas manpower services.",
   },
   {
-    eyebrow: "CONTACT HAFSA TRAVELS",
+    eyebrow: "UMRAH & HAJJ",
     title: (
       <>
-        Reach out for
+        A sacred journey.
         <br />
-        <em>more information.</em>
+        <em>Handled with care.</em>
       </>
     ),
     description:
-      "Contact us by email or WhatsApp for service details and a free consultation.",
+      "Speak with our team about Umrah and Hajj travel arrangements, package information and the next steps.",
     image:
-      "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=88",
-    alt: "People discussing plans together",
-    action: "Contact Us",
-    message: "Hello, I would like to contact Hafsa International Travels Link.",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/The_Ka%27ba%2C_Great_Mosque_of_Mecca%2C_Saudi_Arabia_%284%29.jpg/1920px-The_Ka%27ba%2C_Great_Mosque_of_Mecca%2C_Saudi_Arabia_%284%29.jpg",
+    position: "center 50%",
+    alt: "The Kaaba at Masjid al-Haram in Makkah",
+    action: "Umrah Enquiry",
+    message:
+      "Assalamu Alaikum. I would like information about your Umrah and Hajj services.",
   },
 ];
 
@@ -76,7 +82,10 @@ export default function HeroSlider() {
     <section className="hero" id="home" aria-label="Featured services">
       <div
         className="hero-image"
-        style={{ backgroundImage: `url('${slide.image}')` }}
+        style={{
+          backgroundImage: `url('${slide.image}')`,
+          backgroundPosition: slide.position,
+        }}
         key={slide.image}
         role="img"
         aria-label={slide.alt}
