@@ -103,6 +103,31 @@ const destinations = [
 ];
 
 export default function Home() {
+  const handleConsultationSubmit = (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    const message = [
+      "Hello Hafsa International Travels Link, I would like to request a free consultation.",
+      "",
+      `Name: ${formData.get("firstName")} ${formData.get("lastName")}`,
+      `Email: ${formData.get("email")}`,
+      `Subject: ${formData.get("subject") || "Not specified"}`,
+      `Service: ${formData.get("service")}`,
+      `Preferred appointment date: ${formData.get("appointmentDate") || "Flexible"}`,
+      `Preferred time: ${formData.get("appointmentTime") || "Flexible"}`,
+      `Message: ${formData.get("message") || "No additional message"}`,
+    ].join("\\n");
+
+    window.open(getWhatsAppUrl(message), "_blank", "noopener,noreferrer");
+  };
+
+  const getTodayLocalDate = () => {
+    const now = new Date();
+    const localDate = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
+    return localDate.toISOString().slice(0, 10);
+  };
+
   return (
     <main>
       <HeroSlider />
@@ -410,6 +435,129 @@ export default function Home() {
           <MapPinned size={72} strokeWidth={1} />
         </div>
       </section>
+
+      <section className="consultation-form-section" id="consultation">
+        <div className="consultation-form-inner">
+          <div className="consultation-heading">
+            <span className="eyebrow"><i /> LET'S TALK ABOUT YOUR PLANS</span>
+            <h2>Request a <em>Free Consultation</em></h2>
+            <p>
+              Tell us what you need. Our team will contact you to discuss the
+              next steps and confirm your preferred appointment.
+            </p>
+          </div>
+
+          <form className="consultation-form" onSubmit={handleConsultationSubmit}>
+            <div className="consultation-field-grid">
+              <label className="consultation-field">
+                <span>First name <b>*</b></span>
+                <input type="text" name="firstName" autoComplete="given-name" placeholder="Your first name" required />
+              </label>
+              <label className="consultation-field">
+                <span>Last name <b>*</b></span>
+                <input type="text" name="lastName" autoComplete="family-name" placeholder="Your last name" required />
+              </label>
+              <label className="consultation-field">
+                <span>Email address <b>*</b></span>
+                <input type="email" name="email" autoComplete="email" placeholder="you@example.com" required />
+              </label>
+              <label className="consultation-field">
+                <span>Subject</span>
+                <input type="text" name="subject" placeholder="What would you like to discuss?" />
+              </label>
+              <label className="consultation-field consultation-field-full">
+                <span>Service required <b>*</b></span>
+                <select name="service" defaultValue="" required>
+                  <option value="" disabled>Select a service</option>
+                  <option>Visa Processing</option>
+                  <option>Overseas Manpower</option>
+                  <option>Umrah &amp; Hajj</option>
+                  <option>Tourism</option>
+                  <option>Air Ticket</option>
+                  <option>Free Consultancy</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label className="consultation-field consultation-field-full">
+                <span>Your message</span>
+                <textarea name="message" rows="4" placeholder="Share a few details about your plans or questions..." />
+              </label>
+            </div>
+
+            <div className="appointment-request">
+              <div className="appointment-request-heading">
+                <span className="appointment-icon"><CalendarDays size={19} /></span>
+                <div>
+                  <h3>Request an appointment</h3>
+                  <p>Choose a preferred date and time. Our team will confirm availability.</p>
+                </div>
+              </div>
+              <div className="consultation-field-grid appointment-grid">
+                <label className="consultation-field">
+                  <span>Preferred date</span>
+                  <input type="date" name="appointmentDate" min={getTodayLocalDate()} />
+                </label>
+                <label className="consultation-field">
+                  <span>Preferred time (Bangladesh time)</span>
+                  <select name="appointmentTime" defaultValue="">
+                    <option value="">No preference</option>
+                    <option>10:00 AM - 10:30 AM</option>
+                    <option>10:30 AM - 11:00 AM</option>
+                    <option>11:00 AM - 11:30 AM</option>
+                    <option>11:30 AM - 12:00 PM</option>
+                    <option>12:00 PM - 12:30 PM</option>
+                    <option>2:00 PM - 2:30 PM</option>
+                    <option>2:30 PM - 3:00 PM</option>
+                    <option>3:00 PM - 3:30 PM</option>
+                    <option>3:30 PM - 4:00 PM</option>
+                  </select>
+                </label>
+              </div>
+              <p className="appointment-note">
+                Appointment times are requests only. Your appointment is not confirmed until our team replies.
+              </p>
+            </div>
+
+            <div className="consultation-submit-row">
+              <span>By submitting, your details will open in WhatsApp so our team can respond directly.</span>
+              <button className="button button-gold consultation-submit" type="submit">
+                Send Consultation Request <ArrowUpRight size={17} />
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section className="location-section" id="location">
+        <div className="location-section-inner">
+          <div className="location-copy">
+            <span className="eyebrow"><i /> VISIT OUR AREA</span>
+            <h2>Find Us in <em>Dhaka</em></h2>
+            <p>
+              Our map is centred on Paltan, Dhaka, Bangladesh. Contact us before
+              visiting to confirm the exact office address.
+            </p>
+            <a
+              className="text-link"
+              href="https://www.google.com/maps/search/?api=1&query=Paltan%2C%20Dhaka%2C%20Bangladesh"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open in Google Maps <ArrowUpRight size={17} />
+            </a>
+          </div>
+          <div className="location-map-frame">
+            <iframe
+              title="Map centred on Paltan, Dhaka, Bangladesh"
+              src="https://www.google.com/maps?q=Paltan%2C%20Dhaka%2C%20Bangladesh&z=15&output=embed"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
+
     </main>
   );
 }

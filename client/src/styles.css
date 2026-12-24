@@ -2915,3 +2915,343 @@ body {
     padding: 18px 19px 20px;
   }
 }
+
+
+/* Consultation form */
+.consultation-form-section {
+  position: relative;
+  overflow: hidden;
+  padding: 92px 24px 96px;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(212, 175, 98, .10), transparent 25%),
+    linear-gradient(135deg, #071B35 0%, #10395d 55%, #071B35 100%);
+  color: #ffffff;
+}
+
+.consultation-form-inner {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 1000px);
+  margin: 0 auto;
+}
+
+.consultation-heading {
+  max-width: 680px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.consultation-heading .eyebrow,
+.location-copy .eyebrow {
+  color: #D4AF62;
+}
+
+.consultation-heading h2 {
+  margin: 13px 0 12px;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+}
+
+.consultation-heading h2 em {
+  color: #D4AF62;
+  font-style: normal;
+}
+
+.consultation-heading > p {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #d5dfeb;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.consultation-form {
+  padding: clamp(22px, 4vw, 42px);
+  border: 1px solid rgba(255, 255, 255, .19);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .055);
+  box-shadow: 0 24px 65px rgba(0, 0, 0, .16);
+  backdrop-filter: blur(8px);
+}
+
+.consultation-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px 24px;
+}
+
+.consultation-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.consultation-field > span {
+  color: #f3f6fa;
+}
+
+.consultation-field > span b {
+  color: #D4AF62;
+}
+
+.consultation-field input,
+.consultation-field select,
+.consultation-field textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, .4);
+  border-radius: 5px;
+  outline: none;
+  background: rgba(255, 255, 255, .075);
+  color: #ffffff;
+  font: inherit;
+  font-size: 13px;
+  transition: border-color .2s, box-shadow .2s, background .2s;
+}
+
+.consultation-field input,
+.consultation-field select {
+  min-height: 48px;
+  padding: 0 14px;
+}
+
+.consultation-field textarea {
+  min-height: 116px;
+  padding: 13px 14px;
+  resize: vertical;
+}
+
+.consultation-field input::placeholder,
+.consultation-field textarea::placeholder {
+  color: rgba(235, 241, 248, .55);
+}
+
+.consultation-field select option {
+  background: #ffffff;
+  color: #071B35;
+}
+
+.consultation-field input:focus,
+.consultation-field select:focus,
+.consultation-field textarea:focus {
+  border-color: #D4AF62;
+  background: rgba(255, 255, 255, .11);
+  box-shadow: 0 0 0 3px rgba(212, 175, 98, .16);
+}
+
+.consultation-field-full {
+  grid-column: 1 / -1;
+}
+
+.appointment-request {
+  margin-top: 36px;
+  padding: 26px;
+  border: 1px solid rgba(212, 175, 98, .32);
+  border-radius: 8px;
+  background: rgba(2, 14, 29, .22);
+}
+
+.appointment-request-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 24px;
+}
+
+.appointment-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 8px;
+  background: #D4AF62;
+  color: #071B35;
+}
+
+.appointment-request-heading h3 {
+  margin: 0 0 5px;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.appointment-request-heading p {
+  margin: 0;
+  color: #c9d5e3;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.appointment-grid {
+  gap: 19px 22px;
+}
+
+.appointment-note {
+  margin: 16px 0 0;
+  color: #d4deea;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.consultation-submit-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.consultation-submit-row > span {
+  max-width: 440px;
+  color: #cbd7e5;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.consultation-submit {
+  min-height: 50px;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 22px;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Paltan map section */
+.location-section {
+  padding: 86px 24px;
+  background: #f4f7fb;
+  border-top: 1px solid rgba(7, 27, 53, .08);
+}
+
+.location-section-inner {
+  display: grid;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  grid-template-columns: minmax(260px, .72fr) minmax(0, 1.28fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.location-copy h2 {
+  margin: 14px 0 14px;
+  color: #071B35;
+  font-size: clamp(28px, 3.3vw, 38px);
+  line-height: 1.2;
+}
+
+.location-copy h2 em {
+  color: #D4AF62;
+  font-style: normal;
+}
+
+.location-copy > p {
+  max-width: 390px;
+  margin: 0 0 20px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.location-copy .text-link {
+  color: #9b7736;
+}
+
+.location-map-frame {
+  min-height: 360px;
+  overflow: hidden;
+  border: 1px solid rgba(7, 27, 53, .14);
+  border-radius: 10px;
+  background: #e6edf5;
+  box-shadow: 0 18px 42px rgba(7, 27, 53, .10);
+}
+
+.location-map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 390px;
+  border: 0;
+}
+
+@media (max-width: 760px) {
+  .consultation-form-section {
+    padding: 72px 20px;
+  }
+
+  .consultation-field-grid {
+    gap: 20px;
+  }
+
+  .appointment-request {
+    padding: 20px;
+  }
+
+  .consultation-submit-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .consultation-submit {
+    width: 100%;
+  }
+
+  .location-section {
+    padding: 68px 20px;
+  }
+
+  .location-section-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .location-copy > p {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 540px) {
+  .consultation-heading {
+    margin-bottom: 30px;
+  }
+
+  .consultation-form {
+    padding: 21px 17px;
+  }
+
+  .consultation-field-grid {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .consultation-field-full {
+    grid-column: auto;
+  }
+
+  .appointment-request {
+    margin-top: 27px;
+    padding: 17px 14px;
+  }
+
+  .appointment-request-heading {
+    align-items: flex-start;
+  }
+
+  .location-map-frame {
+    min-height: 300px;
+  }
+
+  .location-map-frame iframe {
+    height: 310px;
+  }
+}
