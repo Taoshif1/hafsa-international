@@ -39,7 +39,7 @@ export default function Footer() {
           <h4>Explore</h4>
           <a href="/#about">About Us</a>
           <a href="/#services">Our Services</a>
-          <a href="/#projects">Projects</a>
+          <a href="/#projects">Updates</a>
           <a href="/#clients">Clients</a>
           <a href="/#destinations">Destinations</a>
           <a href="/#contact">Contact</a>
@@ -87,7 +87,7 @@ export default function Footer() {
             <ArrowUpRight size={15} /> Message us on WhatsApp
           </a>
           <span>
-            <MapPin size={15} /> Bangladesh
+            <MapPin size={15} /> 49/1, Paltan, Dhaka, Bangladesh
           </span>
         </div>
       </div>
