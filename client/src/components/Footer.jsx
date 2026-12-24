@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="footer-main">
         <div className="footer-brand-col">
           <Link to="/" className="brand footer-brand">
-            <span className="brand-logo-wrap"><img className="brand-logo" src="/hafsa-logo.webp" alt="" /></span>
+            <span className="brand-logo-wrap"><img className="brand-logo" src="/hafsa-logo.jpg" alt="" /></span>
             <span className="brand-copy">
               <strong>HAFSA</strong>
               <small>INTERNATIONAL TRAVELS LINK</small>
