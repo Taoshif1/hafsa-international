@@ -594,8 +594,7 @@ export default function Home() {
             <span className="eyebrow"><i /> VISIT OUR AREA</span>
             <h2>Find Us in <em>Dhaka</em></h2>
             <p>
-              Our map is centred on Paltan, Dhaka, Bangladesh. Contact us before
-              visiting to confirm the exact office address.
+              Our office address is 49/1, Paltan, Dhaka, Bangladesh. Use the map below to locate our area before visiting.
             </p>
             <a
               className="text-link"
