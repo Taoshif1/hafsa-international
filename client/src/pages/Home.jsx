@@ -7,6 +7,7 @@ import {
   MoonStar,
   FileCheck2,
   MapPinned,
+  CalendarDays,
 } from "lucide-react";
 import HeroSlider from "../components/HeroSlider";
 import { SITE_INFO } from "../data/siteData";
