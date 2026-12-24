@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="footer-main">
         <div className="footer-brand-col">
           <Link to="/" className="brand footer-brand">
-            <span className="brand-mark">H</span>
+            <span className="brand-logo-wrap"><img className="brand-logo" src="/hafsa-logo.webp" alt="" /></span>
             <span className="brand-copy">
               <strong>HAFSA</strong>
               <small>INTERNATIONAL TRAVELS LINK</small>
@@ -19,6 +19,11 @@ export default function Footer() {
             Travel, tourism and overseas manpower support. Contact our team to
             discuss your requirements and next steps.
           </p>
+          <div className="footer-photo-credits">
+            <span>Hero photography</span>
+            <a href="https://commons.wikimedia.org/wiki/File:Dubai_constr_workers.jpg" target="_blank" rel="noreferrer">Dubai workers: Paul Keller, CC BY 2.0</a>
+            <a href="https://commons.wikimedia.org/wiki/File:The_Ka%27ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg" target="_blank" rel="noreferrer">Kaaba: Richard Mortel, CC BY 2.0</a>
+          </div>
           <div className="footer-socials">
             <a
               href={getWhatsAppUrl()}
@@ -34,6 +39,8 @@ export default function Footer() {
           <h4>Explore</h4>
           <a href="/#about">About Us</a>
           <a href="/#services">Our Services</a>
+          <a href="/#projects">Projects</a>
+          <a href="/#clients">Clients</a>
           <a href="/#destinations">Destinations</a>
           <a href="/#contact">Contact</a>
         </div>
