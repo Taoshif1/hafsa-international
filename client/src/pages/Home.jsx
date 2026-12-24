@@ -113,11 +113,13 @@ export default function Home() {
       "",
       `Name: ${formData.get("firstName")} ${formData.get("lastName")}`,
       `Email: ${formData.get("email")}`,
+      `Phone / WhatsApp: ${formData.get("phone")}`,
       `Subject: ${formData.get("subject") || "Not specified"}`,
       `Service: ${formData.get("service")}`,
-      `Preferred appointment date: ${formData.get("appointmentDate") || "Flexible"}`,
-      `Preferred time: ${formData.get("appointmentTime") || "Flexible"}`,
-      `Message: ${formData.get("message") || "No additional message"}`,
+      `Preferred contact: ${formData.get("contactMethod")}`,
+      `Preferred appointment date: ${formData.get("appointmentDate")}`,
+      `Preferred time: ${formData.get("appointmentTime")}`,
+      `Message: ${formData.get("message")}`,
     ].join("\n");
 
     window.open(getWhatsAppUrl(message), "_blank", "noopener,noreferrer");
@@ -207,6 +209,11 @@ export default function Home() {
       </section>
 
       <section className="wix-overview-section" aria-label="Company information">
+        <div className="wix-overview-heading">
+          <span className="eyebrow"><i /> MORE FROM HAFSA</span>
+          <h2>Information &amp; <em>Updates</em></h2>
+          <p>Stay connected with our team for service information and announcements.</p>
+        </div>
         <div className="wix-overview-grid">
           <article className="wix-overview-card">
             <span className="eyebrow"><i /> HAFSA TRAVELS</span>
@@ -220,20 +227,19 @@ export default function Home() {
             </a>
           </article>
           <article className="wix-overview-card" id="projects">
-            <span className="eyebrow"><i /> PLAN WITH US</span>
-            <h2>Travel <em>Projects</em></h2>
+            <span className="eyebrow"><i /> LATEST INFORMATION</span>
+            <h2>Latest <em>Updates</em></h2>
             <p>
-              Have a travel, tourism or overseas recruitment requirement?
-              Share your plans with our team and discuss the available service
-              options and next steps.
+              Ask our team for current visa guidance, travel information,
+              Umrah package details and overseas recruitment announcements.
             </p>
             <a
               className="text-link"
-              href={getWhatsAppUrl("Hello, I would like to discuss a travel or recruitment project.")}
+              href={getWhatsAppUrl("Hello, please share your latest service information and updates.")}
               target="_blank"
               rel="noreferrer"
             >
-              Discuss your plans <ArrowUpRight size={16} />
+              Get updates <ArrowUpRight size={16} />
             </a>
           </article>
           <article className="wix-overview-card" id="clients">
@@ -334,7 +340,7 @@ export default function Home() {
           </a>
           <div className="about-stats">
             <div><strong>06</strong><span>Service areas</span></div>
-            <div><strong>06</strong><span>Team members</span></div>
+            <div><strong>08</strong><span>Team profiles</span></div>
           </div>
         </div>
       </section>
@@ -345,69 +351,110 @@ export default function Home() {
             <span className="eyebrow"><i /> THE PEOPLE BEHIND HAFSA</span>
             <h2 id="team-title">Meet Our <em>Team</em></h2>
             <p>
-              Meet the people coordinating our travel, tourism, visa and
-              manpower services.
+              Our leadership, operations team and international associates
+              supporting travel, visa and overseas manpower enquiries.
             </p>
           </div>
 
-          <div className="team-grid">
-            <article className="team-card">
-              <div className="team-photo">
+          <div className="team-featured-list">
+            <article className="team-featured-row">
+              <div className="team-featured-photo">
                 <img src="/team/mohammed-hossain.webp" alt="Mohammed Hossain" loading="lazy" />
               </div>
-              <div className="team-card-info">
+              <div className="team-featured-info">
+                <span className="team-category">LEADERSHIP</span>
                 <h3>MOHAMMED HOSSAIN</h3>
                 <span className="team-role">PROPRIETOR</span>
               </div>
             </article>
 
-            <article className="team-card">
-              <div className="team-photo">
+            <article className="team-featured-row is-reversed">
+              <div className="team-featured-photo">
                 <img src="/team/sanjida-akter.webp" alt="Sanjida Akter" loading="lazy" />
               </div>
-              <div className="team-card-info">
+              <div className="team-featured-info">
+                <span className="team-category">LEADERSHIP</span>
                 <h3>Sanjida Akter</h3>
                 <span className="team-role">Chief Executive Officer (CEO)</span>
               </div>
             </article>
 
-            <article className="team-card">
-              <div className="team-photo">
+            <article className="team-featured-row">
+              <div className="team-featured-photo">
                 <img src="/team/ratul-hasan-rafi.webp" alt="Ratul Hasan Rafi" loading="lazy" />
               </div>
-              <div className="team-card-info">
+              <div className="team-featured-info">
+                <span className="team-category">LEADERSHIP</span>
                 <h3>RATUL HASAN RAFI</h3>
                 <span className="team-role">GENERAL MANAGER</span>
               </div>
             </article>
 
-            <article className="team-card">
-              <div className="team-photo">
+            <article className="team-featured-row is-reversed">
+              <div className="team-featured-photo">
                 <img src="/team/sharmin-akhter.webp" alt="Sharmin Akhter" loading="lazy" />
               </div>
-              <div className="team-card-info">
+              <div className="team-featured-info">
+                <span className="team-category">LEADERSHIP</span>
                 <h3>Sharmin Akhter</h3>
                 <span className="team-role">Deputy General Manager (DGM)</span>
               </div>
             </article>
+          </div>
 
-            <article className="team-card">
-              <div className="team-photo">
+          <div className="team-subsection-heading">
+            <span className="eyebrow"><i /> OPERATIONS TEAM</span>
+            <h3>Our Service <em>Specialists</em></h3>
+          </div>
+          <div className="team-compact-grid">
+            <article className="team-compact-card">
+              <div className="team-compact-photo">
                 <img src="/team/mamun-hossain.webp" alt="Mamun Hossain" loading="lazy" />
               </div>
-              <div className="team-card-info">
-                <h3>MAMUN HOSSAIN</h3>
+              <div className="team-compact-info">
+                <h4>MAMUN HOSSAIN</h4>
                 <span className="team-role">VISA PROCESSING OFFICER</span>
               </div>
             </article>
 
-            <article className="team-card">
-              <div className="team-photo team-photo-placeholder" role="img" aria-label="Koushik Ahmed profile photo placeholder">
+            <article className="team-compact-card">
+              <div className="team-compact-photo team-photo-placeholder" role="img" aria-label="Koushik Ahmed profile photo placeholder">
                 <span className="team-initials">KA</span>
               </div>
-              <div className="team-card-info">
-                <h3>Koushik Ahmed</h3>
+              <div className="team-compact-info">
+                <h4>Koushik Ahmed</h4>
                 <span className="team-role">Air Ticketing Officer</span>
+              </div>
+            </article>
+          </div>
+
+          <div className="team-subsection-heading team-associates-heading">
+            <span className="eyebrow"><i /> INTERNATIONAL ASSOCIATES</span>
+            <h3>Global <em>Support Network</em></h3>
+          </div>
+          <div className="team-compact-grid">
+            <article className="team-compact-card team-associate-card">
+              <div className="team-compact-photo">
+                <img src="/team/azimul-haque-khan.webp" alt="Azimul Haque Khan" loading="lazy" />
+              </div>
+              <div className="team-compact-info">
+                <h4>Azimul Haque Khan</h4>
+                <span className="team-role">Senior International Visa Consultant</span>
+                <p>Europe – International Visa Support</p>
+                <small>Based in France, Europe</small>
+                <small className="team-company">HAFSA INTERNATIONAL TRAVELS LINK</small>
+              </div>
+            </article>
+
+            <article className="team-compact-card team-associate-card">
+              <div className="team-compact-photo team-photo-placeholder" role="img" aria-label="Cyprus associate profile placeholder">
+                <span className="team-initials">CY</span>
+              </div>
+              <div className="team-compact-info">
+                <h4>Cyprus Associate</h4>
+                <span className="team-role">PROFILE DETAILS PENDING</span>
+                <p>Name, designation and contact details will be added once confirmed.</p>
+                <small>Cyprus</small>
               </div>
             </article>
           </div>
@@ -463,6 +510,10 @@ export default function Home() {
                 <input type="email" name="email" autoComplete="email" placeholder="you@example.com" required />
               </label>
               <label className="consultation-field">
+                <span>Phone / WhatsApp <b>*</b></span>
+                <input type="tel" name="phone" autoComplete="tel" placeholder="+880 1XXXXXXXXX" required />
+              </label>
+              <label className="consultation-field">
                 <span>Subject</span>
                 <input type="text" name="subject" placeholder="What would you like to discuss?" />
               </label>
@@ -495,13 +546,13 @@ export default function Home() {
               </div>
               <div className="consultation-field-grid appointment-grid">
                 <label className="consultation-field">
-                  <span>Preferred date</span>
-                  <input type="date" name="appointmentDate" min={getTodayLocalDate()} />
+                  <span>Preferred date <b>*</b></span>
+                  <input type="date" name="appointmentDate" min={getTodayLocalDate()} required />
                 </label>
                 <label className="consultation-field">
-                  <span>Preferred time (Bangladesh time)</span>
-                  <select name="appointmentTime" defaultValue="">
-                    <option value="">No preference</option>
+                  <span>Preferred time (Bangladesh time) <b>*</b></span>
+                  <select name="appointmentTime" defaultValue="" required>
+                    <option value="" disabled>Select a time slot</option>
                     <option>10:00 AM - 10:30 AM</option>
                     <option>10:30 AM - 11:00 AM</option>
                     <option>11:00 AM - 11:30 AM</option>
@@ -513,9 +564,17 @@ export default function Home() {
                     <option>3:30 PM - 4:00 PM</option>
                   </select>
                 </label>
+                <label className="consultation-field consultation-field-full">
+                  <span>Preferred contact method <b>*</b></span>
+                  <select name="contactMethod" defaultValue="Phone call" required>
+                    <option>Phone call</option>
+                    <option>WhatsApp call</option>
+                    <option>Office visit at 49/1, Paltan</option>
+                  </select>
+                </label>
               </div>
               <p className="appointment-note">
-                Appointment times are requests only. Your appointment is not confirmed until our team replies.
+                All dates and time slots are appointment requests. Our team will contact you to confirm availability.
               </p>
             </div>
 
@@ -540,7 +599,7 @@ export default function Home() {
             </p>
             <a
               className="text-link"
-              href="https://www.google.com/maps/search/?api=1&query=Paltan%2C%20Dhaka%2C%20Bangladesh"
+              href="https://www.google.com/maps/search/?api=1&query=49%2F1%2C%20Paltan%2C%20Dhaka%2C%20Bangladesh"
               target="_blank"
               rel="noreferrer"
             >
@@ -549,8 +608,8 @@ export default function Home() {
           </div>
           <div className="location-map-frame">
             <iframe
-              title="Map centred on Paltan, Dhaka, Bangladesh"
-              src="https://www.google.com/maps?q=Paltan%2C%20Dhaka%2C%20Bangladesh&z=15&output=embed"
+              title="Map for 49/1, Paltan, Dhaka, Bangladesh"
+              src="https://www.google.com/maps?q=49%2F1%2C%20Paltan%2C%20Dhaka%2C%20Bangladesh&z=17&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
