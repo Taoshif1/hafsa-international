@@ -1,0 +1,17 @@
+hafsa-travels-frontend/
+├── client/
+│   ├── src/
+│   │   ├── components/   # Navbar, HeroSlider, Footer
+│   │   ├── context/      # Frontend demo login state
+│   │   ├── data/         # Business information and demo login credentials
+│   │   ├── lib/          # WhatsApp link helper
+│   │   ├── pages/        # Home, Login, Account
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── styles.css
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+├── package.json
+├── PROMPTS.md
+└── README.md
