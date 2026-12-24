@@ -15,7 +15,7 @@ const navLinks = [
   { label: "Home", href: "#home" },
   { label: "About Us", href: "#about" },
   { label: "Services", href: "#services" },
-  { label: "Projects", href: "#projects" },
+  { label: "Updates", href: "#projects" },
   { label: "Clients", href: "#clients" },
   { label: "Destinations", href: "#destinations" },
   { label: "Contact", href: "#contact" },
