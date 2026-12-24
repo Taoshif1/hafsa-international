@@ -1964,3 +1964,508 @@ h2 {
   flex: 0 0 auto;
   margin-top: 1px;
 }
+
+/* Hafsa International Travels Link: white, navy and gold brand theme */
+:root {
+  color: #071B35;
+  background: #ffffff;
+  --bg: #ffffff;
+  --bg-soft: #f4f7fb;
+  --bg-card: #ffffff;
+  --green: #D4AF62;
+  --green-bright: #D4AF62;
+  --green-dark: #071B35;
+  --white: #ffffff;
+  --muted: #64748b;
+  --line: rgba(7, 27, 53, .13);
+}
+
+html,
+body {
+  background: #ffffff;
+  color: #071B35;
+}
+
+.site-header {
+  background: rgba(255, 255, 255, .96);
+  border-bottom: 1px solid rgba(7, 27, 53, .12);
+  box-shadow: 0 4px 18px rgba(7, 27, 53, .045);
+}
+
+.brand-mark {
+  background: linear-gradient(145deg, #f5e8c8, #D4AF62);
+  color: #071B35;
+  box-shadow: 0 8px 24px rgba(212, 175, 98, .2);
+}
+
+.brand-copy strong {
+  color: #071B35;
+}
+
+.brand-copy small {
+  color: #64748b;
+}
+
+.nav-link {
+  color: #253b58;
+}
+
+.nav-link:hover,
+.login-link span {
+  color: #D4AF62;
+}
+
+.header-cta,
+.button-primary,
+.button-gold {
+  background: #D4AF62;
+  color: #071B35;
+  border-color: #D4AF62;
+}
+
+.header-cta:hover,
+.button-primary:hover,
+.button-gold:hover {
+  background: #e4c987;
+  color: #071B35;
+}
+
+.login-link {
+  color: #071B35;
+}
+
+.account-avatar {
+  background: #071B35;
+  color: #D4AF62;
+}
+
+.account-menu {
+  background: #ffffff;
+  color: #071B35;
+  border-color: rgba(7, 27, 53, .14);
+  box-shadow: 0 20px 50px rgba(7, 27, 53, .16);
+}
+
+.account-menu a,
+.account-menu button {
+  color: #253b58;
+}
+
+.account-menu a:hover,
+.account-menu button:hover {
+  background: #f4f7fb;
+  color: #071B35;
+}
+
+.mobile-menu-toggle {
+  color: #071B35;
+  border-color: rgba(7, 27, 53, .18);
+}
+
+.hero {
+  background: #071B35;
+}
+
+.hero-shade {
+  background:
+    linear-gradient(90deg, rgba(7, 27, 53, .91) 0%, rgba(7, 27, 53, .76) 38%, rgba(7, 27, 53, .28) 72%, rgba(7, 27, 53, .14) 100%),
+    linear-gradient(0deg, rgba(7, 27, 53, .62) 0%, transparent 42%, rgba(7, 27, 53, .12) 100%);
+}
+
+.hero-eyebrow,
+.eyebrow,
+.text-link,
+.service-link {
+  color: #a98237;
+}
+
+.hero-eyebrow i,
+.eyebrow i {
+  background: #D4AF62;
+}
+
+.button-primary,
+.button-gold {
+  color: #071B35;
+}
+
+.hero-text-link {
+  color: #ffffff;
+}
+
+.wix-intro {
+  max-width: 920px;
+  padding-top: 64px;
+  padding-bottom: 42px;
+  text-align: center;
+}
+
+.wix-intro h2 {
+  margin: 16px 0 14px;
+  color: #071B35;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(25px, 3vw, 38px);
+  line-height: 1.2;
+  letter-spacing: -.04em;
+}
+
+.wix-intro p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.contact-info-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 24px max(32px, calc((100% - 1120px) / 2));
+  background: #071B35;
+  color: #ffffff;
+}
+
+.contact-info-copy h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(17px, 2vw, 23px);
+  font-weight: 600;
+}
+
+.contact-info-copy p {
+  margin: 0;
+  color: #e5eaf1;
+  font-size: 12px;
+}
+
+.contact-info-copy a {
+  color: #D4AF62;
+}
+
+.contact-info-copy a:hover {
+  text-decoration: underline;
+}
+
+.wix-overview-section {
+  padding: 36px 0 55px;
+  background: #ffffff;
+}
+
+.wix-overview-grid {
+  width: min(1120px, calc(100% - 64px));
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.wix-overview-card {
+  padding: 28px 25px;
+  border: 1px solid rgba(7, 27, 53, .12);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.wix-overview-card h2 {
+  margin: 12px 0 10px;
+  color: #071B35;
+  font-family: 'Manrope', sans-serif;
+  font-size: 23px;
+}
+
+.wix-overview-card h2 em {
+  color: #D4AF62;
+  font-family: var(--serif);
+  font-weight: 400;
+}
+
+.wix-overview-card p {
+  min-height: 83px;
+  margin: 0 0 16px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.service-card {
+  background: #ffffff;
+  border-color: rgba(7, 27, 53, .13);
+  box-shadow: 0 8px 28px rgba(7, 27, 53, .045);
+}
+
+.service-card:hover {
+  background: #ffffff;
+  border-color: rgba(212, 175, 98, .65);
+  box-shadow: 0 14px 36px rgba(7, 27, 53, .09);
+}
+
+.service-card h3 {
+  color: #071B35;
+}
+
+.service-card p {
+  color: #64748b;
+}
+
+.service-icon,
+.why-icon {
+  background: #f5ecd8;
+  color: #071B35;
+}
+
+.service-number {
+  color: #9aa7b8;
+}
+
+.service-link:hover,
+.text-link:hover {
+  color: #071B35;
+}
+
+.destination-section {
+  background: #f4f7fb;
+  border-top: 1px solid rgba(7, 27, 53, .08);
+  border-bottom: 1px solid rgba(7, 27, 53, .08);
+}
+
+.destination-heading h2 {
+  max-width: 650px;
+  color: #071B35;
+}
+
+.destination-heading h2 em {
+  color: #D4AF62;
+}
+
+.destination-heading > p {
+  color: #64748b;
+}
+
+.destination-card {
+  background: #071B35;
+  box-shadow: 0 10px 26px rgba(7, 27, 53, .12);
+}
+
+.destination-shade {
+  background: linear-gradient(0deg, rgba(7, 27, 53, .88), rgba(7, 27, 53, .03) 72%);
+}
+
+.destination-title strong {
+  color: #ffffff;
+}
+
+.destination-title small {
+  color: #e6eaf0;
+}
+
+.why-section {
+  background: #ffffff;
+}
+
+.why-intro h2,
+.why-list h3 {
+  color: #071B35;
+}
+
+.why-intro p,
+.why-list p {
+  color: #64748b;
+}
+
+.why-list {
+  border-color: rgba(7, 27, 53, .13);
+}
+
+.why-list > div {
+  border-color: rgba(7, 27, 53, .13);
+}
+
+.contact-banner {
+  background: linear-gradient(105deg, #071B35 0%, #0d2a4b 52%, #071B35 100%);
+}
+
+.contact-banner .eyebrow {
+  color: #D4AF62;
+}
+
+.contact-banner h2,
+.contact-banner h2 em {
+  color: #ffffff;
+}
+
+.contact-banner h2 em {
+  color: #D4AF62;
+}
+
+.contact-banner p {
+  color: #dce4ef;
+}
+
+.button-light {
+  background: #ffffff;
+  color: #071B35;
+}
+
+.button-light:hover {
+  background: #f4ead2;
+  color: #071B35;
+}
+
+.site-footer {
+  background: #071B35;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+}
+
+.footer-brand-col > p,
+.footer-col a,
+.footer-col span {
+  color: #c1ccda;
+}
+
+.footer-col h4 {
+  color: #ffffff;
+}
+
+.footer-contact svg,
+.footer-socials a {
+  color: #D4AF62;
+}
+
+.footer-socials a {
+  border-color: rgba(212, 175, 98, .4);
+}
+
+.footer-socials a:hover {
+  background: #D4AF62;
+  color: #071B35;
+}
+
+.footer-col a:hover {
+  color: #D4AF62;
+}
+
+.footer-bottom {
+  color: #aab7c7;
+  border-color: rgba(255, 255, 255, .12);
+}
+
+.auth-page {
+  background: #f4f7fb;
+  color: #071B35;
+}
+
+.auth-form-panel {
+  background: #ffffff;
+}
+
+.auth-icon {
+  background: #f5ecd8;
+  color: #071B35;
+}
+
+.auth-form-wrap h2,
+.auth-form label {
+  color: #071B35;
+}
+
+.auth-form input {
+  border-color: #d8e0ea;
+  color: #071B35;
+}
+
+.auth-form input:focus {
+  border-color: #D4AF62;
+  box-shadow: 0 0 0 3px rgba(212, 175, 98, .16);
+}
+
+.auth-switch a,
+.back-home:hover {
+  color: #a98237;
+}
+
+.account-page {
+  background: #f4f7fb;
+  color: #071B35;
+}
+
+.account-page h1,
+.account-detail-heading h2 {
+  color: #071B35;
+}
+
+.account-detail-card {
+  background: #ffffff;
+  border-color: rgba(7, 27, 53, .13);
+  box-shadow: 0 12px 34px rgba(7, 27, 53, .06);
+}
+
+.account-detail-row {
+  color: #33465e;
+}
+
+.account-detail-row svg {
+  color: #a98237;
+}
+
+.account-note {
+  color: #718096;
+}
+
+.whatsapp-float {
+  background: #19be79;
+}
+
+@media (max-width: 800px) {
+  .main-nav {
+    background: #ffffff;
+    border-bottom: 1px solid rgba(7, 27, 53, .12);
+  }
+
+  .nav-link {
+    color: #071B35;
+    border-color: rgba(7, 27, 53, .09);
+  }
+
+  .contact-info-strip {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .wix-overview-grid {
+    width: calc(100% - 50px);
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .wix-overview-card p {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .wix-intro {
+    padding-top: 52px;
+    padding-bottom: 34px;
+  }
+
+  .wix-intro h2 {
+    font-size: 25px;
+  }
+
+  .contact-info-copy p {
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-info-strip {
+    padding: 25px 21px;
+  }
+
+  .wix-overview-grid {
+    width: calc(100% - 42px);
+  }
+}
