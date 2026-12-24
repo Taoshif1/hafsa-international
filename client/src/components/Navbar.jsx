@@ -65,7 +65,7 @@ export default function Navbar() {
           aria-label="Hafsa International Travels Link home"
           onClick={() => setMobileOpen(false)}
         >
-          <span className="brand-mark">H</span>
+          <span className="brand-logo-wrap"><img className="brand-logo" src="/hafsa-logo.webp" alt="" /></span>
           <span className="brand-copy">
             <strong>HAFSA</strong>
             <small>INTERNATIONAL TRAVELS LINK</small>
