@@ -15,6 +15,8 @@ const navLinks = [
   { label: "Home", href: "#home" },
   { label: "About Us", href: "#about" },
   { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
+  { label: "Clients", href: "#clients" },
   { label: "Destinations", href: "#destinations" },
   { label: "Contact", href: "#contact" },
 ];
@@ -40,8 +42,7 @@ export default function Navbar() {
     if (window.location.pathname !== "/") {
       navigate("/");
       window.setTimeout(
-        () =>
-          document.querySelector(href)?.scrollIntoView({ behavior: "smooth" }),
+        () => document.querySelector(href)?.scrollIntoView({ behavior: "smooth" }),
         100,
       );
       return;
@@ -86,9 +87,7 @@ export default function Navbar() {
           ))}
           <a
             className="mobile-contact"
-            href={getWhatsAppUrl(
-              "Hello, I would like a free travel consultation.",
-            )}
+            href={getWhatsAppUrl("Hello, I would like a free travel consultation.")}
             target="_blank"
             rel="noreferrer"
           >
@@ -99,9 +98,7 @@ export default function Navbar() {
         <div className="header-actions">
           <a
             className="header-cta"
-            href={getWhatsAppUrl(
-              "Hello, I would like a free travel consultation.",
-            )}
+            href={getWhatsAppUrl("Hello, I would like a free travel consultation.")}
             target="_blank"
             rel="noreferrer"
           >
@@ -129,15 +126,14 @@ export default function Navbar() {
                   <Link to="/account" onClick={() => setAccountOpen(false)}>
                     <UserRound size={16} /> My Account
                   </Link>
-                  <a
-                    href="#contact"
+                  <button
                     onClick={() => {
                       setAccountOpen(false);
                       goToSection("#contact");
                     }}
                   >
                     <CalendarDays size={16} /> Booking Enquiry
-                  </a>
+                  </button>
                   <button onClick={handleLogout}>
                     <LogOut size={16} /> Log Out
                   </button>
