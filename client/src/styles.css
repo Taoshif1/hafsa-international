@@ -3255,3 +3255,449 @@ body {
     height: 310px;
   }
 }
+
+
+/* Reduce the empty gap below the service cards and introduce a clear updates heading. */
+.services-section {
+  padding-bottom: 34px;
+}
+
+.wix-overview-section {
+  padding-top: 22px;
+  padding-bottom: 64px;
+}
+
+.wix-overview-heading {
+  width: min(760px, calc(100% - 48px));
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.wix-overview-heading .eyebrow {
+  color: #9b7736;
+}
+
+.wix-overview-heading h2 {
+  margin: 10px 0 8px;
+  color: #071B35;
+  font-size: clamp(26px, 3vw, 34px);
+}
+
+.wix-overview-heading h2 em {
+  color: #D4AF62;
+  font-style: normal;
+}
+
+.wix-overview-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Full branded service artwork should remain uncropped inside the card. */
+.service-card-image {
+  aspect-ratio: 754 / 498;
+  background: #eaf0f7;
+}
+
+.service-card-image img {
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Team layout: first four people alternate image/text rows; final profiles are paired. */
+.team-featured-list {
+  display: grid;
+  gap: 18px;
+}
+
+.team-featured-row {
+  display: grid;
+  grid-template-columns: minmax(185px, 260px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(22px, 4vw, 54px);
+  min-height: 240px;
+  padding: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(7, 27, 53, .12);
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 9px 28px rgba(7, 27, 53, .045);
+}
+
+.team-featured-row.is-reversed {
+  grid-template-columns: minmax(0, 1fr) minmax(185px, 260px);
+}
+
+.team-featured-row.is-reversed .team-featured-photo {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.team-featured-row.is-reversed .team-featured-info {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.team-featured-photo {
+  width: 100%;
+  height: 236px;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #e9eef5;
+}
+
+.team-featured-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  transition: transform .4s ease;
+}
+
+.team-featured-row:hover .team-featured-photo img {
+  transform: scale(1.035);
+}
+
+.team-featured-info {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 16px 12px;
+}
+
+.team-category {
+  color: #9b7736;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.team-featured-info h3 {
+  margin: 0;
+  color: #071B35;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(20px, 2.3vw, 28px);
+  line-height: 1.3;
+  letter-spacing: -.03em;
+}
+
+.team-featured-info .team-role,
+.team-compact-info .team-role {
+  color: #D4AF62;
+  background: #071B35;
+}
+
+.team-subsection-heading {
+  margin: 48px 0 20px;
+}
+
+.team-subsection-heading .eyebrow {
+  color: #9b7736;
+}
+
+.team-subsection-heading h3 {
+  margin: 9px 0 0;
+  color: #071B35;
+  font-size: clamp(21px, 2.4vw, 27px);
+}
+
+.team-subsection-heading h3 em {
+  color: #D4AF62;
+  font-style: normal;
+}
+
+.team-compact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.team-compact-card {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 18px;
+  padding: 17px;
+  border: 1px solid rgba(7, 27, 53, .12);
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 9px 25px rgba(7, 27, 53, .045);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.team-compact-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(212, 175, 98, .65);
+  box-shadow: 0 14px 32px rgba(7, 27, 53, .09);
+}
+
+.team-compact-photo {
+  display: grid;
+  width: 122px;
+  height: 145px;
+  flex: 0 0 122px;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #e9eef5;
+}
+
+.team-compact-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.team-compact-info {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.team-compact-info h4 {
+  margin: 0;
+  color: #071B35;
+  font-family: 'Manrope', sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.team-compact-info p {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.team-compact-info small {
+  color: #64748b;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.team-compact-info .team-company {
+  color: #9b7736;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .06em;
+}
+
+.team-associates-heading {
+  margin-top: 44px;
+}
+
+.team-associate-card .team-compact-photo {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(212, 175, 98, .20), transparent 36%),
+    linear-gradient(145deg, #f8f4e9, #e7edf5);
+}
+
+/* Keep appointment form inputs legible and aligned as the form grows. */
+.consultation-field input[type="date"] {
+  color-scheme: dark;
+}
+
+.consultation-field select {
+  cursor: pointer;
+}
+
+.appointment-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.appointment-note {
+  max-width: 760px;
+}
+
+/* Exact office-area map label and card sizing. */
+.location-copy .location-address {
+  display: block;
+  margin: 0 0 12px;
+  color: #071B35;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+@media (max-width: 800px) {
+  .services-section {
+    padding-bottom: 28px;
+  }
+
+  .wix-overview-section {
+    padding-top: 18px;
+  }
+
+  .team-featured-row,
+  .team-featured-row.is-reversed {
+    grid-template-columns: minmax(145px, 210px) minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .team-featured-row.is-reversed .team-featured-photo {
+    grid-column: 2;
+  }
+
+  .team-featured-row.is-reversed .team-featured-info {
+    grid-column: 1;
+  }
+
+  .team-featured-photo {
+    height: 210px;
+  }
+
+  .team-compact-grid {
+    gap: 14px;
+  }
+
+  .team-compact-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .team-compact-photo {
+    width: 100%;
+    height: 190px;
+    flex-basis: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .wix-overview-heading {
+    width: calc(100% - 36px);
+    margin-bottom: 22px;
+  }
+
+  .wix-overview-section {
+    padding-top: 15px;
+    padding-bottom: 44px;
+  }
+
+  .team-section {
+    padding: 62px 0 70px;
+  }
+
+  .team-featured-list {
+    gap: 13px;
+  }
+
+  .team-featured-row,
+  .team-featured-row.is-reversed {
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 13px;
+    min-height: 154px;
+    padding: 10px;
+  }
+
+  .team-featured-row.is-reversed .team-featured-photo {
+    grid-column: 2;
+  }
+
+  .team-featured-row.is-reversed .team-featured-info {
+    grid-column: 1;
+  }
+
+  .team-featured-photo {
+    height: 148px;
+  }
+
+  .team-featured-info {
+    gap: 8px;
+    padding: 7px 2px;
+  }
+
+  .team-category {
+    font-size: 8px;
+    letter-spacing: .12em;
+  }
+
+  .team-featured-info h3 {
+    font-size: 14px;
+  }
+
+  .team-featured-info .team-role {
+    padding: 6px 7px;
+    font-size: 8px;
+  }
+
+  .team-subsection-heading {
+    margin: 34px 0 16px;
+  }
+
+  .team-compact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .team-compact-card {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+  }
+
+  .team-compact-photo {
+    width: 100%;
+    height: 145px;
+    flex: 0 0 145px;
+  }
+
+  .team-compact-info {
+    gap: 8px;
+  }
+
+  .team-compact-info h4 {
+    font-size: 12px;
+  }
+
+  .team-compact-info .team-role {
+    padding: 6px 7px;
+    font-size: 8px;
+  }
+
+  .team-compact-info p {
+    font-size: 10px;
+  }
+
+  .team-compact-info small {
+    font-size: 9px;
+  }
+
+  .appointment-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .team-featured-row,
+  .team-featured-row.is-reversed {
+    grid-template-columns: 94px minmax(0, 1fr);
+  }
+
+  .team-featured-photo {
+    height: 132px;
+  }
+
+  .team-compact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-compact-card {
+    flex-direction: row;
+  }
+
+  .team-compact-photo {
+    width: 100px;
+    height: 122px;
+    flex: 0 0 100px;
+  }
+}
