@@ -18,6 +18,8 @@ const services = [
     icon: FileCheck2,
     title: "Visa Processing",
     copy: "Information and assistance with visa requirements, documentation and application preparation.",
+    image: "/services/visa-processing.webp",
+    alt: "Passport page with international visa and entry stamps",
     message: "Hello, I need information about visa processing. Please contact me.",
   },
   {
@@ -25,6 +27,8 @@ const services = [
     icon: BriefcaseBusiness,
     title: "Manpower",
     copy: "Enquire about overseas recruitment and manpower services, including the information and documents required.",
+    image: "/services/serbia-work.webp",
+    alt: "Serbian flag and landmark building representing overseas work destinations",
     message: "Hello, I would like to enquire about your manpower services.",
   },
   {
@@ -32,6 +36,8 @@ const services = [
     icon: MoonStar,
     title: "Umrah",
     copy: "Ask about Umrah travel arrangements and available package details for your pilgrimage.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/The_Ka%27ba%2C_Great_Mosque_of_Mecca,_Saudi_Arabia_%284%29.jpg/1920px-The_Ka%27ba%2C_Great_Mosque_of_Mecca,_Saudi_Arabia_%284%29.jpg",
+    alt: "The Kaaba at Masjid al-Haram in Makkah",
     message: "Hello, please share information about your Umrah services.",
   },
   {
@@ -39,6 +45,8 @@ const services = [
     icon: Globe2,
     title: "Tourism",
     copy: "Discuss destination options and travel arrangements for your next holiday or trip.",
+    image: "/services/tourism.webp",
+    alt: "World landmarks and international tourism destinations",
     message: "Hello, I would like information about your tourism services.",
   },
   {
@@ -46,6 +54,8 @@ const services = [
     icon: Plane,
     title: "Air Ticket",
     copy: "Get in touch for flight information and assistance with air ticket enquiries.",
+    image: "/services/air-ticket.webp",
+    alt: "Passenger aircraft flying above the clouds",
     message: "Hello, I need information about air ticketing.",
   },
   {
@@ -53,6 +63,8 @@ const services = [
     icon: Headset,
     title: "Free Consultancy",
     copy: "Contact the team to discuss your travel, visa, Umrah or manpower requirements.",
+    image: "/services/free-consultancy.webp",
+    alt: "Travel and service consultation in an office",
     message: "Hello, I would like to request a free consultation.",
   },
 ];
@@ -141,20 +153,27 @@ export default function Home() {
             const Icon = service.icon;
             return (
               <article className="service-card" key={service.number}>
-                <div className="service-card-top">
-                  <span className="service-icon"><Icon size={21} /></span>
+                <div className="service-card-image">
+                  <img
+                    src={service.image}
+                    alt={service.alt}
+                    loading="lazy"
+                  />
                   <span className="service-number">{service.number}</span>
+                  <span className="service-icon"><Icon size={21} /></span>
                 </div>
-                <h3>{service.title}</h3>
-                <p>{service.copy}</p>
-                <a
-                  href={getWhatsAppUrl(service.message)}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="service-link"
-                >
-                  Learn more <ArrowUpRight size={16} />
-                </a>
+                <div className="service-card-body">
+                  <h3>{service.title}</h3>
+                  <p>{service.copy}</p>
+                  <a
+                    href={getWhatsAppUrl(service.message)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="service-link"
+                  >
+                    Learn more <ArrowUpRight size={16} />
+                  </a>
+                </div>
               </article>
             );
           })}
