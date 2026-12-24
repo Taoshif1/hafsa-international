@@ -118,7 +118,7 @@ export default function Home() {
       `Preferred appointment date: ${formData.get("appointmentDate") || "Flexible"}`,
       `Preferred time: ${formData.get("appointmentTime") || "Flexible"}`,
       `Message: ${formData.get("message") || "No additional message"}`,
-    ].join("\\n");
+    ].join("\n");
 
     window.open(getWhatsAppUrl(message), "_blank", "noopener,noreferrer");
   };
