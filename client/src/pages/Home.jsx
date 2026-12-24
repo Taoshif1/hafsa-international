@@ -267,16 +267,17 @@ export default function Home() {
           </div>
         </div>
         <div className="about-copy">
-          <span className="eyebrow"><i /> ABOUT US</span>
-          <h2>About <em>Hafsa</em></h2>
+          <span className="eyebrow"><i /> ABOUT OUR COMPANY</span>
+          <h2>About <em>Us</em></h2>
           <p className="section-lead">
-            Hafsa International Travels Link provides information and
-            assistance for travel, tourism and overseas manpower enquiries.
+            Hafsa International Travels Link is here to assist with travel,
+            tourism and overseas manpower enquiries.
           </p>
           <p>
             Our services include visa processing, manpower, Umrah, tourism,
-            air ticketing and free consultancy. Reach out by email or WhatsApp
-            to discuss your requirements and the information you need.
+            air ticketing and free consultancy. Our team works with clients to
+            understand their requirements and share the relevant service
+            information, documentation guidance and next steps.
           </p>
           <a
             className="text-link"
@@ -288,7 +289,82 @@ export default function Home() {
           </a>
           <div className="about-stats">
             <div><strong>06</strong><span>Service areas</span></div>
-            <div><strong>06</strong><span>Featured destinations</span></div>
+            <div><strong>06</strong><span>Team members</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="team-section" aria-labelledby="team-title">
+        <div className="team-section-inner">
+          <div className="team-section-heading">
+            <span className="eyebrow"><i /> THE PEOPLE BEHIND HAFSA</span>
+            <h2 id="team-title">Meet Our <em>Team</em></h2>
+            <p>
+              Meet the people coordinating our travel, tourism, visa and
+              manpower services.
+            </p>
+          </div>
+
+          <div className="team-grid">
+            <article className="team-card">
+              <div className="team-photo">
+                <img src="/team/mohammed-hossain.webp" alt="Mohammed Hossain" loading="lazy" />
+              </div>
+              <div className="team-card-info">
+                <h3>MOHAMMED HOSSAIN</h3>
+                <span className="team-role">PROPRIETOR</span>
+              </div>
+            </article>
+
+            <article className="team-card">
+              <div className="team-photo">
+                <img src="/team/sanjida-akter.webp" alt="Sanjida Akter" loading="lazy" />
+              </div>
+              <div className="team-card-info">
+                <h3>Sanjida Akter</h3>
+                <span className="team-role">Chief Executive Officer (CEO)</span>
+              </div>
+            </article>
+
+            <article className="team-card">
+              <div className="team-photo">
+                <img src="/team/ratul-hasan-rafi.webp" alt="Ratul Hasan Rafi" loading="lazy" />
+              </div>
+              <div className="team-card-info">
+                <h3>RATUL HASAN RAFI</h3>
+                <span className="team-role">GENERAL MANAGER</span>
+              </div>
+            </article>
+
+            <article className="team-card">
+              <div className="team-photo">
+                <img src="/team/sharmin-akhter.webp" alt="Sharmin Akhter" loading="lazy" />
+              </div>
+              <div className="team-card-info">
+                <h3>Sharmin Akhter</h3>
+                <span className="team-role">Deputy General Manager (DGM)</span>
+              </div>
+            </article>
+
+            <article className="team-card">
+              <div className="team-photo">
+                <img src="/team/mamun-hossain.webp" alt="Mamun Hossain" loading="lazy" />
+              </div>
+              <div className="team-card-info">
+                <h3>MAMUN HOSSAIN</h3>
+                <span className="team-role">VISA PROCESSING OFFICER</span>
+              </div>
+            </article>
+
+            <article className="team-card">
+              <div className="team-photo team-photo-placeholder" role="img" aria-label="Koushik Ahmed profile photo placeholder">
+                <span className="team-initials">KA</span>
+              </div>
+              <div className="team-card-info">
+                <h3>Koushik Ahmed</h3>
+                <span className="team-role">Air Ticketing Officer</span>
+              </div>
+            </article>
           </div>
         </div>
       </section>
